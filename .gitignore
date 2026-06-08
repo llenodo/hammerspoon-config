@@ -1,0 +1,9 @@
+# Hammerspoon
+.DS_Store
+
+# Hammerspoon auto-generated / local state
+.hcdownloads/
+*.log
+
+# Spoons are typically installed locally; uncomment to ignore them
+# Spoons/
